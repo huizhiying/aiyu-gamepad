@@ -9,9 +9,9 @@ import android.os.PowerManager;
 import android.provider.Settings;
 
 /**
- * 非华为安卓机型的系统适配：识别品牌 / ROM，给出对应的无障碍、自启动、后台保活说明，
+ * 主流安卓机型的系统适配：识别品牌 / ROM，给出对应的无障碍、自启动、后台保活说明，
  * 并提供尽量直达各厂商设置页的入口（失败时回退到应用详情 / 电池优化列表）。
- * 按用户要求：华为 / 鸿蒙（HUAWEI）除外，不做适配；荣耀 HONOR 属于独立 MagicOS，正常适配。
+ * 华为 / 鸿蒙（HUAWEI）因系统限制较多、适配难度较大，当前版本暂未适配；荣耀 HONOR 属于独立 MagicOS，正常适配。
  */
 public class OemCompat {
 
@@ -21,7 +21,7 @@ public class OemCompat {
     public static final int BRAND_HONOR = 3;    // 荣耀（MagicOS）
     public static final int BRAND_SAMSUNG = 4;  // 三星（One UI）
     public static final int BRAND_MEIZU = 5;    // 魅族（Flyme）
-    public static final int BRAND_HUAWEI = 6;   // 华为 / 鸿蒙（按要求除外）
+    public static final int BRAND_HUAWEI = 6;   // 华为 / 鸿蒙（系统限制较多、适配难度较大，当前版本暂未适配）
     public static final int BRAND_AOSP = 7;     // 原生 Android / Pixel / 摩托罗拉 / 其他
 
     private static String low(String s) {
@@ -83,7 +83,7 @@ public class OemCompat {
             case BRAND_HONOR: return "荣耀（MagicOS）";
             case BRAND_SAMSUNG: return "三星（One UI）";
             case BRAND_MEIZU: return "魅族（Flyme）";
-            case BRAND_HUAWEI: return "华为（HarmonyOS / EMUI，本版本除外）";
+            case BRAND_HUAWEI: return "华为（HarmonyOS / EMUI，系统限制较多、适配难度较大，暂未适配）";
             default: return "原生 Android / 其他安卓系统";
         }
     }
@@ -117,7 +117,7 @@ public class OemCompat {
                 sb.append("无障碍路径：设置 → 辅助功能 → 无障碍 → 已安装的服务 → 爱语陪玩手柄 → 开启。\n");
                 break;
             case BRAND_HUAWEI:
-                sb.append("按约定本版本不包含华为 / 鸿蒙适配（华为除外），系统可能拦截无障碍或后台保活；建议改用非华为安卓手机。\n");
+                sb.append("华为 / 鸿蒙因系统限制较多、适配难度较大，当前版本暂未适配；系统可能拦截无障碍或后台保活，建议改用其他安卓手机。\n");
                 break;
             default:
                 sb.append("无障碍路径：设置 → 无障碍 → 已下载的应用（或已安装的服务）→ 爱语陪玩手柄 → 开启。\n")
@@ -160,7 +160,7 @@ public class OemCompat {
                   .append("设置 → 电池 → 耗电管理 → 应用耗电管理 → 允许后台运行。");
                 break;
             case BRAND_HUAWEI:
-                sb.append("华为 / 鸿蒙设备不在本版本适配范围（华为除外），自启动与后台保活可能被系统限制，出现掉线需手动重新开启无障碍与后台权限。");
+                sb.append("华为 / 鸿蒙因系统限制较多、适配难度较大，当前版本暂未适配；自启动与后台保活可能被系统限制，出现掉线需手动重新开启无障碍与后台权限。");
                 break;
             default:
                 sb.append("电池优化：设置 → 应用 → 爱语 / 爱语陪玩手柄 → 电池 → 选择「不受限制」。\n")

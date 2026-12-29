@@ -48,7 +48,7 @@
             android:value="爱语陪玩手柄" />
         <meta-data
             android:name="com.shuoshuo.aiyu.plugin.desc"
-            android:value="爱语陪玩手柄 v1.5.14：通用陪玩提速——每回合只保留最近 1 张截图并精简历史，画面变化检测更灵敏，新增本地 wait_change 与 tap/swipe 的 wait_change_ms（棋类走完一步可本地等对方，不再空耗模型回合），提示词优化为边说边落子不单占回合；同步适配「像素小农场」v1.14.1；跨品牌安卓适配（小米/Redmi HyperOS·MIUI、OPPO/OnePlus/realme ColorOS、vivo/iQOO OriginOS、荣耀 MagicOS、三星 One UI、魅族 Flyme、原生 Android；华为/鸿蒙除外）；全新图标（自适应）；「游戏结束自动总结发主聊天」开关；插件总开关；内置五子棋与游戏包管理" />
+            android:value="爱语陪玩手柄 v1.5.14：通用陪玩提速——每回合只保留最近 1 张截图并精简历史，画面变化检测更灵敏，新增本地 wait_change 与 tap/swipe 的 wait_change_ms（棋类走完一步可本地等对方，不再空耗模型回合），提示词优化为边说边落子不单占回合；同步适配「像素小农场」v1.17.1；跨品牌安卓适配（小米/Redmi HyperOS·MIUI、OPPO/OnePlus/realme ColorOS、vivo/iQOO OriginOS、荣耀 MagicOS、三星 One UI、魅族 Flyme、原生 Android；华为/鸿蒙因系统限制较多、适配难度较大暂未适配）；全新图标（自适应）；「游戏结束自动总结发主聊天」开关；插件总开关；内置五子棋与游戏包管理" />
         <meta-data
             android:name="com.shuoshuo.aiyu.plugin.author"
             android:value="辉影" />

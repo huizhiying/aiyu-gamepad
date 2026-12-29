@@ -184,12 +184,12 @@ public class MainActivity extends Activity {
         c1.addView(tip1, lpTop(10));
         root.addView(c1);
 
-        // ---- ①.5 系统适配与后台保活（按品牌自动识别，华为除外）----
-        LinearLayout cSys = card("🛡️ 系统适配与后台保活（非华为安卓 · 自动识别）");
+        // ---- ①.5 系统适配与后台保活（按品牌自动识别；华为 / 鸿蒙暂未适配）----
+        LinearLayout cSys = card("🛡️ 系统适配与后台保活（主流安卓 · 自动识别）");
         TextView tvSysGuide = text(OemCompat.keepAliveGuide(this), 12, GRAY, false);
         tvSysGuide.setLineSpacing(dp(2), 1f);
         cSys.addView(tvSysGuide, lpTop(6));
-        TextView sysNote = text("支持：小米/Redmi（MIUI/HyperOS）、OPPO/OnePlus/realme（ColorOS）、vivo/iQOO（OriginOS）、荣耀（MagicOS）、三星（One UI）、魅族（Flyme）及原生 Android；华为/鸿蒙（华为除外）不在适配范围。", 11, 0xFFB0B0BA, false);
+        TextView sysNote = text("支持：小米/Redmi（MIUI/HyperOS）、OPPO/OnePlus/realme（ColorOS）、vivo/iQOO（OriginOS）、荣耀（MagicOS）、三星（One UI）、魅族（Flyme）及原生 Android；华为/鸿蒙因系统限制较多、适配难度较大，暂未适配。", 11, 0xFFB0B0BA, false);
         sysNote.setLineSpacing(dp(2), 1f);
         cSys.addView(sysNote, lpTop(8));
 
