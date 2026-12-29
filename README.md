@@ -9,8 +9,8 @@
 
 不下载源码、不装开发工具，直接在 Releases 页面下载 APK 就能安装：
 
-1. **主程序**：打开 [爱语陪玩手柄 Releases](https://github.com/huizhiying/aiyu-gamepad/releases/latest)，下载 `爱语陪玩手柄-v1.5.14.apk`。
-2. **配套游戏包**：打开 [像素小农场 Releases](https://github.com/huizhiying/aiyu-farm-pack/releases/latest)，下载 `像素小农场-游戏包-v1.17.1.apk`（不玩农场可以只装主程序）。
+1. **主程序**：打开 [爱语陪玩手柄 Releases](https://github.com/huizhiying/aiyu-gamepad/releases/latest)，下载 `AiyuGamePad-v1.5.14.apk`（爱语陪玩手柄主程序）。
+2. **配套游戏包**：打开 [像素小农场 Releases](https://github.com/huizhiying/aiyu-farm-pack/releases/latest)，下载 `AiyuFarmPack-v1.17.1.apk`（像素小农场游戏包；不玩农场可以只装主程序）。
 3. 按手机提示允许“安装未知应用”；安卓 11 及以上可用，华为 / 鸿蒙暂未适配。
 4. 先装主程序，再装游戏包；打开手柄后按 [使用说明.md](使用说明.md) 连接爱语。
 
