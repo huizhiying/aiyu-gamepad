@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">爱语陪玩手柄</string>
+    <string name="accessibility_summary">让她亲自操作屏幕陪你玩游戏</string>
+    <string name="accessibility_desc">「爱语陪玩手柄」用它来：读取当前游戏画面截图、在屏幕上替你执行点按和滑动。开启后你可以在爱语里让她亲自看你手机上的游戏画面并动手操作，陪你下棋、玩小游戏。本服务不会读取你的密码或输入内容。</string>
+</resources>
